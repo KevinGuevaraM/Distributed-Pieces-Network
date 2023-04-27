@@ -1,0 +1,71 @@
+{
+    "name": "dog",
+    "size": 16,
+    "pieces": [
+        {
+            "piece":"Plate 1x2 black",
+            "amount":1
+        },
+        {
+            "piece":"Slope 1x1 black",
+            "amount":3
+        },
+        {
+            "piece":"Slope 2x1 curved inverted black",
+            "amount":2
+        },
+        {
+            "piece":"Technic pin with short friction ridges black",
+            "amount":1
+        },
+        {
+            "piece":"Brick 1x1 yellow",
+            "amount":2
+        },
+        {
+            "piece":"Brick 1x1 modified with studs on 2 sides yellow",
+            "amount":2
+        },
+        {
+            "piece":"Plate 1x1 yellow",
+            "amount":2
+        },
+        {
+            "piece":"Plate 2x2 yellow",
+            "amount":1
+        },
+        {
+            "piece":"Plate 2x3 yellow",
+            "amount":1
+        },
+        {
+            "piece":"Plate 1x1 modified with tooth vertical yellow",
+            "amount":1
+        },
+        {
+            "piece":"Plate 1x2 modified with 1 stud yellow",
+            "amount":1
+        },
+        {
+            "piece":"Slope 4x1 curved yellow",
+            "amount":2
+        },
+        {
+            "piece":"Technic 1x1 brick with hole yellow",
+            "amount":1
+        },
+        {
+            "piece":"Technic 1x2 brick with hole yellow",
+            "amount":1
+        },
+        {
+            "piece":"Plate 2x4 white",
+            "amount":1
+        },
+        {
+            "piece":"Tile 1x1 round eye pattern",
+            "amount":2
+        }
+    ]
+
+}
